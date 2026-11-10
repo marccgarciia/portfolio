@@ -343,6 +343,7 @@
         };
         let autoMode = false, heroVisible = true, touchUntil = 0;
         const tick = (now) => {
+            if (document.documentElement.classList.contains('dust-on')) { running = false; return; }
             if (autoMode && now > touchUntil) {
                 // mòbil: llum que voreja sola per la quadrícula
                 mouse.x = W * (0.5 + 0.34 * Math.sin(now * 0.00042));
@@ -361,6 +362,7 @@
         window.addEventListener('resize', resize, { passive: true });
         if (!reduce && window.matchMedia('(hover: hover)').matches) {
             hero.addEventListener('pointermove', (e) => {
+                if (document.documentElement.classList.contains('dust-on')) return;
                 const r = gridCv.getBoundingClientRect();
                 mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
                 if (mouse.k < 0.02) { mouse.sx = mouse.x; mouse.sy = mouse.y; }
