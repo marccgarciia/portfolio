@@ -168,6 +168,12 @@ Renovació integral del web de l'entitat cultural, amb un disseny actual, una ex
 Web landing ⇒ Web landing ⇒ Landing page
 Lloc web de presentació de Finances, una aplicació de finances personals per a iPhone. Explica la seva proposta de valor i el seu enfocament en la privacitat de l'usuari. ⇒ Sitio web de presentación de Finances, una aplicación de finanzas personales para iPhone. Explica su propuesta de valor y su enfoque en la privacidad del usuario. ⇒ Presentation website for Finances, a personal finance app for iPhone. It explains the app's value proposition and its focus on user privacy.
 Web de campanya ⇒ Web de campaña ⇒ Campaign website
+Aplicació iOS ⇒ Aplicación iOS ⇒ iOS app
+Ja disponible a l'App Store ⇒ Ya disponible en la App Store ⇒ Now available on the App Store
+Finances per a iPhone ⇒ Finances para iPhone ⇒ Finances for iPhone
+Aplicació per gestionar les finances personals: comptes, pressupost per categories i evolució mes a mes. ⇒ Aplicación para gestionar las finanzas personales: cuentas, presupuesto por categorías y evolución mes a mes. ⇒ App to manage your personal finances: accounts, budget by category and month-by-month progress.
+Sense registre ⇒ Sin registro ⇒ No sign-up
+Sense connectar el banc ⇒ Sin conectar el banco ⇒ No bank connection
 Web de la campanya de La Grossa de Cap d'Any del Ball de Diables del Prat, amb comptador enrere, números, informació de les participacions i formulari de sol·licitud. ⇒ Web de la campaña de La Grossa de Cap d'Any del Ball de Diables del Prat, con cuenta atrás, números, información de las participaciones y formulario de solicitud. ⇒ Campaign website for the Ball de Diables del Prat's Grossa de Cap d'Any lottery draw, with a countdown, numbers, ticket information and a request form.
 
 Gestió i creixement ⇒ Gestión y crecimiento ⇒ Management and growth
@@ -236,7 +242,7 @@ Maillot de ciclisme del Ball de Diables del Prat ⇒ Maillot de ciclismo del Bal
 
 # Textos que es queden iguals en les 3 llengües (noms propis, tecnologies, xifres...)
 SAME = """
-Marc García-Cuevas|La Grossa|2026|balldediablesdelprat.cat/grossa|marcg-c20@hotmail.es|HTML|CSS|JavaScript|TypeScript|React|Node.js|Tailwind CSS|Python|.NET / C#|PHP / Laravel|WordPress|SQL|API REST|Postman|Azure|Linux|Git|Anthropic Claude|OpenAI API (ChatGPT)|GitHub Copilot / Microsoft Copilot|Figma|Adobe XD|Sketch|Framer|UI/UX|Illustrator|Canva|Photoshop|Lightroom|After Effects|Premiere Pro|CapCut|DaVinci Resolve|Motion graphics|SEO|Responsive|Astro|Landing pages|CMS|Blog|Backoffice|CRM|Stripe|Webhooks|Mapbox|Google|APIs REST|Core Web Vitals|AEO / GEO|SEO i GEO|Schema|Sitemaps|CDN|Uptime|LCP|INP|Instagram|Reels|Social|Reel|Post|Story|Auto|Campus|OK|Web · WhatsApp|Audiovisual|Roll-up|Estela English|Academy|Finances App|Joan Avilés|Alyseu Consultores|Ball de Diables|del Prat|app.financesapp.es|joanaviles.art|alyseu.com|balldediablesdelprat.cat|financesapp.es|@balldediablesdelprat|@federacioelnus|@estelaenglishacademy|@ballsdediables|El Nus|Estela English Academy|Ball de Diables del Prat|Xarxa de Balls de Diables de Catalunya|LinkedIn|GitHub|Festa Major 2026 🔥|© 2026 Marc García-Cuevas de Paz|Federació El Nus|Xarxa de Balls de Diables|Marc García-Cuevas|·|2.4K|184|1.2 s|68 ms|2026|2025|2024
+Marc García-Cuevas|Finances|Download on the App Store|La Grossa|2026|balldediablesdelprat.cat/grossa|marcg-c20@hotmail.es|HTML|CSS|JavaScript|TypeScript|React|Node.js|Tailwind CSS|Python|.NET / C#|PHP / Laravel|WordPress|SQL|API REST|Postman|Azure|Linux|Git|Anthropic Claude|OpenAI API (ChatGPT)|GitHub Copilot / Microsoft Copilot|Figma|Adobe XD|Sketch|Framer|UI/UX|Illustrator|Canva|Photoshop|Lightroom|After Effects|Premiere Pro|CapCut|DaVinci Resolve|Motion graphics|SEO|Responsive|Astro|Landing pages|CMS|Blog|Backoffice|CRM|Stripe|Webhooks|Mapbox|Google|APIs REST|Core Web Vitals|AEO / GEO|SEO i GEO|Schema|Sitemaps|CDN|Uptime|LCP|INP|Instagram|Reels|Social|Reel|Post|Story|Auto|Campus|OK|Web · WhatsApp|Audiovisual|Roll-up|Estela English|Academy|Finances App|Joan Avilés|Alyseu Consultores|Ball de Diables|del Prat|app.financesapp.es|joanaviles.art|alyseu.com|balldediablesdelprat.cat|financesapp.es|@balldediablesdelprat|@federacioelnus|@estelaenglishacademy|@ballsdediables|El Nus|Estela English Academy|Ball de Diables del Prat|Xarxa de Balls de Diables de Catalunya|LinkedIn|GitHub|Festa Major 2026 🔥|© 2026 Marc García-Cuevas de Paz|Federació El Nus|Xarxa de Balls de Diables|Marc García-Cuevas|·|2.4K|184|1.2 s|68 ms|2026|2025|2024
 """
 
 DICT = {"es": {}, "en": {}}
@@ -550,6 +556,9 @@ def build(lang):
     src = src.replace("<!--@NAVRIGHT@-->", f'<div class="nav-right">{lang_switch(lang)}{cta}</div>')
     src = src.replace("<!--@MMFOOT@-->", f'<div class="mm-foot">{lang_switch(lang, True)}<span>marcg-c20@hotmail.es</span></div>')
     src = src.replace('<html lang="ca">', f'<html lang="{lang}">')
+
+    # 2b) imatges que depenen de la llengua (p. ex. captures de l'app)
+    src = src.replace("{lang}", lang)
 
     # 3) rutes relatives per a es/ i en/
     if lang != "ca":
