@@ -56,4 +56,7 @@ CNAME, robots.txt, sitemap.xml, favicons
 
 - `main` és el que està publicat.
 - `develop` és la branca de treball: es fusiona a `main` quan una versió està revisada.
-- `hero-dust` és un experiment (partícules al títol del hero) que no s'ha publicat.
+- `experiments` guarda proves que no s'han publicat però que es volen conservar per si algun dia
+  s'hi torna (ara mateix: l'explosió de partícules del títol del hero). Cada prova és un commit
+  amb el seu missatge; per recuperar-ne una: `git cherry-pick <commit>`.
+- `portfolio-v1` és el portfolio antic, conservat com a arxiu.
