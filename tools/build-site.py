@@ -172,8 +172,7 @@ Aplicació iOS ⇒ Aplicación iOS ⇒ iOS app
 Ja disponible a l'App Store ⇒ Ya disponible en la App Store ⇒ Now available on the App Store
 Finances per a iPhone ⇒ Finances para iPhone ⇒ Finances for iPhone
 Aplicació per gestionar les finances personals: comptes, pressupost per categories i evolució mes a mes. ⇒ Aplicación para gestionar las finanzas personales: cuentas, presupuesto por categorías y evolución mes a mes. ⇒ App to manage your personal finances: accounts, budget by category and month-by-month progress.
-Sense registre ⇒ Sin registro ⇒ No sign-up
-Sense connectar el banc ⇒ Sin conectar el banco ⇒ No bank connection
+Web de Finances → ⇒ Web de Finances → ⇒ Finances website →
 Web de la campanya de La Grossa de Cap d'Any del Ball de Diables del Prat, amb comptador enrere, números, informació de les participacions i formulari de sol·licitud. ⇒ Web de la campaña de La Grossa de Cap d'Any del Ball de Diables del Prat, con cuenta atrás, números, información de las participaciones y formulario de solicitud. ⇒ Campaign website for the Ball de Diables del Prat's Grossa de Cap d'Any lottery draw, with a countdown, numbers, ticket information and a request form.
 
 Gestió i creixement ⇒ Gestión y crecimiento ⇒ Management and growth
