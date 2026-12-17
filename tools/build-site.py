@@ -464,21 +464,18 @@ def head(lang):
 </head>"""
 
 def lang_switch(lang, mobile=False):
-    base = {"ca": "index.html", "es": "es/index.html", "en": "en/index.html"}
+    """Selector d'idioma (CA / ES / EN). Les rutes són relatives: la portada és a l'arrel, es/ i en/ són subcarpetes."""
+    def href(target):
+        if target == lang:
+            return "index.html"
+        if lang == "ca":
+            return "index.html" if target == "ca" else f"{target}/index.html"
+        return "../index.html" if target == "ca" else f"../{target}/index.html"
+
     out = []
     for l in LANGS:
-        if lang == "ca":
-            href = base[l]
-        else:
-            href = ("../" + base[l]) if l != lang and l == "ca" else (("../" + base[l]) if l != lang else "index.html")
-            if l == lang:
-                href = "index.html"
-            elif l == "ca":
-                href = "../index.html"
-            else:
-                href = "../" + base[l]
         on = ' class="on" aria-current="true"' if l == lang else ""
-        out.append(f'<a href="{href}" hreflang="{l}" lang="{l}"{on}>{l.upper()}</a>')
+        out.append(f'<a href="{href(l)}" hreflang="{l}" lang="{l}"{on}>{l.upper()}</a>')
     cls = "lang-sw lang-sw-m" if mobile else "lang-sw"
     return f'<div class="{cls}" aria-label="Language">' + "".join(out) + "</div>"
 
