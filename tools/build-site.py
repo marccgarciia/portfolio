@@ -213,7 +213,7 @@ Disseny & Branding ⇒ Diseño y Branding ⇒ Design & Branding
 Materials gràfics per a esdeveniments i entitats culturals. ⇒ Materiales gráficos para eventos y entidades culturales. ⇒ Graphic materials for events and cultural organisations.
 Lones ⇒ Lonas ⇒ Banners
 Globus ⇒ Globos ⇒ Balloons
-Figura ⇒ Figura ⇒ Figure
+Vestuari ⇒ Vestuario ⇒ Costumes
 Maillot ⇒ Maillot ⇒ Jersey
 Samarreta ⇒ Camiseta ⇒ T-shirt
 Samarreta del Ball de Diables del Prat ⇒ Camiseta del Ball de Diables del Prat ⇒ Ball de Diables del Prat T-shirt
@@ -235,7 +235,7 @@ Saló de plens de l'Ajuntament del Prat ⇒ Salón de plenos del Ayuntamiento de
 Lones publicitàries ⇒ Lonas publicitarias ⇒ Advertising banners
 Globus aerostàtics ⇒ Globos aerostáticos ⇒ Hot air balloons
 Roll-up corporatiu ⇒ Roll-up corporativo ⇒ Corporate roll-up
-Figura promocional ⇒ Figura promocional ⇒ Promotional figure
+Dibuixos de disseny d'un vestit amb caputxa i banyes, vista frontal i posterior ⇒ Dibujos de diseño de un traje con capucha y cuernos, vista frontal y posterior ⇒ Design drawings of a hooded costume with horns, front and back view
 Maillot de ciclisme del Ball de Diables del Prat ⇒ Maillot de ciclismo del Ball de Diables del Prat ⇒ Cycling jersey for Ball de Diables del Prat
 """
 
