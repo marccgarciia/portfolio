@@ -1,1 +1,11 @@
+# macOS
 .DS_Store
+
+# Material de treball que no es publica (proves, maquetes, captures, vídeos en brut)
+muestras/
+
+# Configuració local d'eines de disseny
+.impeccable/
+
+# Python
+__pycache__/

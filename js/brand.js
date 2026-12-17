@@ -1,5 +1,5 @@
 /* ============================================================
-   BRAND v2 — moviment (inspirat en jorgeml.com)
+   Moviment i interaccions del portfolio
    · Lenis: scroll suau
    · Text reveal amb màscara línia a línia
    · Stagger d'entrada
@@ -242,6 +242,7 @@
         window.addEventListener('resize', onFill, { passive: true });
         updateFill();
     }
+
     /* ---------- Efecte d'escriptura als càrrecs/títols de la trajectòria ---------- */
     const twItems = [...document.querySelectorAll('.traj-item .t')];
     if (twItems.length && !reduce && 'IntersectionObserver' in window) {
@@ -279,6 +280,7 @@
         }, { threshold: 0.3 });
         document.querySelectorAll('.traj-card').forEach(c => tio.observe(c));
     }
+
     /* ---------- Marquesines: velocitat constant (px/s) sigui quina sigui la llargada ---------- */
     const setMarqueeSpeed = () => {
         document.querySelectorAll('.brand-marquee .track, .skills .track').forEach((t) => {
@@ -290,6 +292,7 @@
     setMarqueeSpeed();
     window.addEventListener('load', setMarqueeSpeed);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(setMarqueeSpeed);
+
     /* ---------- Quadrícula de punts del hero que reacciona al ratolí ---------- */
     const gridCv = document.querySelector('.hero-grid');
     if (gridCv && gridCv.getContext) {
@@ -381,6 +384,7 @@
             wake();
         }
     }
+
     /* ---------- Cursor personalitzat: punt blanc + cercle en passar per sobre d'elements clicables ---------- */
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
         const cur = document.createElement('div');
@@ -399,6 +403,7 @@
         window.addEventListener('pointerup', () => cur.classList.remove('down'));
         document.documentElement.addEventListener('pointerleave', () => { shown = false; cur.classList.remove('on'); });
     }
+
     /* ---------- Menú mòbil ---------- */
     const burger = document.querySelector('.brand-burger');
     const mmenu = document.querySelector('.mobile-menu');
@@ -414,6 +419,7 @@
         window.addEventListener('resize', () => { if (window.innerWidth > 760) setMenu(false); }, { passive: true });
         window.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
     }
+
     /* ---------- Visor de vídeo per als vídeos verticals (només mòbil) ---------- */
     const vcards = [...document.querySelectorAll('.vcard .frame')];
     if (vcards.length) {
